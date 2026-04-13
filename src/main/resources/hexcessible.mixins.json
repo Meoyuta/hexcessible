@@ -1,0 +1,25 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.tizu.hexcessible.mixin",
+  "compatibilityLevel": "JAVA_8",
+  "refmap": "hexcessible.refmap.json",
+  "mixins": [
+    "FloatiesMixin",
+    "RenderLibMixin"
+  ],
+  "client": [
+    "DimmedMixin",
+    "DrawStateMixin",
+    "DrawStateScreenMixin",
+    "KeyDocsScreenMixin",
+    "PerWorldLearnMixin",
+    "ShowAllDotsMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  }
+}
