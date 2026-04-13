@@ -19,13 +19,13 @@ public class Hexcessible {
     private static HexcessibleConfig cfg = HexcessibleConfig.get();
 
     public Hexcessible(FMLJavaModLoadingContext context) {
-        //IEventBus modEventBus = context.getModEventBus();
 
-        //modEventBus.addListener(this::commonSetup);
-
-        //MinecraftForge.EVENT_BUS.register(this);
-
-        //context.registerConfig(ModConfig.Type.COMMON, Config.SPEC);
+        /*
+        IEventBus modEventBus = context.getModEventBus();
+        modEventBus.addListener(this::commonSetup);
+        MinecraftForge.EVENT_BUS.register(this);
+        context.registerConfig(ModConfig.Type.COMMON, Config.SPEC);
+         */
     }
 
     public static HexcessibleConfig cfg() {
